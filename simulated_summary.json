@@ -1,0 +1,18 @@
+{
+  "simulated_users": 1000,
+  "sessions": 7913,
+  "feature_events": 35704,
+  "daily_activity_records": 6667,
+  "task_activity_records": 9846,
+  "milestones": 4799,
+  "unique_users_in_users": 1000,
+  "active_flag_rows": 6667,
+  "events_per_user_mean": 35.7,
+  "sessions_per_user_mean": 7.91,
+  "task_completion_records": 5627,
+  "task_completion_rate_record_level": 57.15,
+  "events_unique_ids": 35704,
+  "events_duplicate_id_rows": 0,
+  "sessions_unique_ids": 7913,
+  "users_verified": 851
+}

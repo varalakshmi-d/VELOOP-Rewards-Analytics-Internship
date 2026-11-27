@@ -1,0 +1,170 @@
+workbook,sheet,rows,columns,field,dtype,non_null,null_count,null_pct,distinct_count,sample_values
+VELOOP_Simulated_User_Behavior_1000.xlsx,01_Users_1000,1000,16,user_id,object,1000,0,0.0,1000,VLUSR000001 | VLUSR000002 | VLUSR000003
+VELOOP_Simulated_User_Behavior_1000.xlsx,01_Users_1000,1000,16,full_name,object,1000,0,0.0,606,Aditya Patel | Ananya Sinha | Sakshi Verma
+VELOOP_Simulated_User_Behavior_1000.xlsx,01_Users_1000,1000,16,email,object,1000,0,0.0,1000,aditya.patel1@proton.me | ananya.sinha2@proton.me | sakshi.verma3@proton.me
+VELOOP_Simulated_User_Behavior_1000.xlsx,01_Users_1000,1000,16,age,int64,1000,0,0.0,22,39 | 37 | 24
+VELOOP_Simulated_User_Behavior_1000.xlsx,01_Users_1000,1000,16,gender,object,1000,0,0.0,3,Prefer not to say | Male | Male
+VELOOP_Simulated_User_Behavior_1000.xlsx,01_Users_1000,1000,16,state,object,1000,0,0.0,18,Jharkhand | Assam | Jharkhand
+VELOOP_Simulated_User_Behavior_1000.xlsx,01_Users_1000,1000,16,city,object,1000,0,0.0,50,Jamshedpur | Guwahati | Dhanbad
+VELOOP_Simulated_User_Behavior_1000.xlsx,01_Users_1000,1000,16,registration_datetime,datetime64[ns],1000,0,0.0,1000,2026-07-17 15:13:01 | 2026-08-22 11:21:00 | 2026-04-15 08:09:48
+VELOOP_Simulated_User_Behavior_1000.xlsx,01_Users_1000,1000,16,acquisition_source,object,1000,0,0.0,7,WhatsApp | Referral | Referral
+VELOOP_Simulated_User_Behavior_1000.xlsx,01_Users_1000,1000,16,referral_source_detail,object,154,846,84.6,1,Friend/Family | Friend/Family | Friend/Family
+VELOOP_Simulated_User_Behavior_1000.xlsx,01_Users_1000,1000,16,primary_device,object,1000,0,0.0,4,Android | Android | Android
+VELOOP_Simulated_User_Behavior_1000.xlsx,01_Users_1000,1000,16,platform,object,1000,0,0.0,1,Web | Web | Web
+VELOOP_Simulated_User_Behavior_1000.xlsx,01_Users_1000,1000,16,account_status,object,1000,0,0.0,4,Suspended | Inactive | Inactive
+VELOOP_Simulated_User_Behavior_1000.xlsx,01_Users_1000,1000,16,verification_status,object,1000,0,0.0,2,Verified | Verified | Verified
+VELOOP_Simulated_User_Behavior_1000.xlsx,01_Users_1000,1000,16,onboarding_status,object,1000,0,0.0,3,Completed | Started | Started
+VELOOP_Simulated_User_Behavior_1000.xlsx,01_Users_1000,1000,16,referral_code,object,1000,0,0.0,998,VL187495 | VL870310 | VL740597
+VELOOP_Simulated_User_Behavior_1000.xlsx,02_Sessions,7913,12,session_id,object,7913,0,0.0,7913,SESS0000001 | SESS0000002 | SESS0000003
+VELOOP_Simulated_User_Behavior_1000.xlsx,02_Sessions,7913,12,user_id,object,7913,0,0.0,984,VLUSR000001 | VLUSR000002 | VLUSR000002
+VELOOP_Simulated_User_Behavior_1000.xlsx,02_Sessions,7913,12,session_start,datetime64[ns],7913,0,0.0,7874,2026-08-11 10:30:01 | 2026-08-31 18:05:00 | 2026-08-25 17:27:00
+VELOOP_Simulated_User_Behavior_1000.xlsx,02_Sessions,7913,12,session_end,datetime64[ns],7913,0,0.0,7905,2026-08-11 10:30:46 | 2026-08-31 18:05:30 | 2026-08-25 17:27:30
+VELOOP_Simulated_User_Behavior_1000.xlsx,02_Sessions,7913,12,session_duration_seconds,int64,7913,0,0.0,207,45 | 30 | 30
+VELOOP_Simulated_User_Behavior_1000.xlsx,02_Sessions,7913,12,device,object,7913,0,0.0,4,Android | Android | Android
+VELOOP_Simulated_User_Behavior_1000.xlsx,02_Sessions,7913,12,platform,object,7913,0,0.0,1,Web | Web | Web
+VELOOP_Simulated_User_Behavior_1000.xlsx,02_Sessions,7913,12,entry_point,object,7913,0,0.0,6,Help/Support | Home | Referral Page
+VELOOP_Simulated_User_Behavior_1000.xlsx,02_Sessions,7913,12,exit_feature,object,7447,466,5.89,15,CAPTCHA | Leaderboard | Follow & Earn
+VELOOP_Simulated_User_Behavior_1000.xlsx,02_Sessions,7913,12,events_in_session,int64,7913,0,0.0,33,7 | 2 | 2
+VELOOP_Simulated_User_Behavior_1000.xlsx,02_Sessions,7913,12,features_used_count,int64,7913,0,0.0,6,1 | 2 | 2
+VELOOP_Simulated_User_Behavior_1000.xlsx,02_Sessions,7913,12,session_status,object,7913,0,0.0,1,Completed | Completed | Completed
+VELOOP_Simulated_User_Behavior_1000.xlsx,03_Feature_Events,35704,13,event_id,object,35704,0,0.0,35704,EVT00000001 | EVT00000002 | EVT00000003
+VELOOP_Simulated_User_Behavior_1000.xlsx,03_Feature_Events,35704,13,user_id,object,35704,0,0.0,984,VLUSR000001 | VLUSR000001 | VLUSR000001
+VELOOP_Simulated_User_Behavior_1000.xlsx,03_Feature_Events,35704,13,session_id,object,35704,0,0.0,7611,SESS0000001 | SESS0000001 | SESS0000001
+VELOOP_Simulated_User_Behavior_1000.xlsx,03_Feature_Events,35704,13,event_datetime,datetime64[ns],35704,0,0.0,32194,2026-08-11 10:30:03 | 2026-08-11 10:30:43 | 2026-08-11 10:30:38
+VELOOP_Simulated_User_Behavior_1000.xlsx,03_Feature_Events,35704,13,feature_name,object,35704,0,0.0,15,Missions | Leaderboard | Wallet
+VELOOP_Simulated_User_Behavior_1000.xlsx,03_Feature_Events,35704,13,event_name,object,35704,0,0.0,35,mission_viewed | leaderboard_viewed | wallet_viewed
+VELOOP_Simulated_User_Behavior_1000.xlsx,03_Feature_Events,35704,13,event_status,object,35704,0,0.0,4,Started | Started | Started
+VELOOP_Simulated_User_Behavior_1000.xlsx,03_Feature_Events,35704,13,device,object,35704,0,0.0,4,Android | Android | Android
+VELOOP_Simulated_User_Behavior_1000.xlsx,03_Feature_Events,35704,13,platform,object,35704,0,0.0,1,Web | Web | Web
+VELOOP_Simulated_User_Behavior_1000.xlsx,03_Feature_Events,35704,13,acquisition_source,object,35704,0,0.0,7,WhatsApp | WhatsApp | WhatsApp
+VELOOP_Simulated_User_Behavior_1000.xlsx,03_Feature_Events,35704,13,sequence_number,int64,35704,0,0.0,33,3 | 3 | 1
+VELOOP_Simulated_User_Behavior_1000.xlsx,03_Feature_Events,35704,13,reward_related_flag,object,35704,0,0.0,2,Yes | No | No
+VELOOP_Simulated_User_Behavior_1000.xlsx,03_Feature_Events,35704,13,xp_related_flag,object,35704,0,0.0,2,Yes | No | No
+VELOOP_Simulated_User_Behavior_1000.xlsx,04_Daily_Activity,6667,17,user_id,object,6667,0,0.0,984,VLUSR000001 | VLUSR000002 | VLUSR000002
+VELOOP_Simulated_User_Behavior_1000.xlsx,04_Daily_Activity,6667,17,activity_date,datetime64[ns],6667,0,0.0,164,2026-08-11 | 2026-08-25 | 2026-08-31
+VELOOP_Simulated_User_Behavior_1000.xlsx,04_Daily_Activity,6667,17,session_count,int64,6667,0,0.0,10,1 | 1 | 1
+VELOOP_Simulated_User_Behavior_1000.xlsx,04_Daily_Activity,6667,17,session_duration_minutes,float64,6667,0,0.0,249,18.2 | 4.4 | 4.0
+VELOOP_Simulated_User_Behavior_1000.xlsx,04_Daily_Activity,6667,17,event_count,int64,6667,0,0.0,62,17 | 4 | 5
+VELOOP_Simulated_User_Behavior_1000.xlsx,04_Daily_Activity,6667,17,feature_count,int64,6667,0,0.0,15,10 | 4 | 4
+VELOOP_Simulated_User_Behavior_1000.xlsx,04_Daily_Activity,6667,17,task_count,int64,6667,0,0.0,34,8 | 1 | 1
+VELOOP_Simulated_User_Behavior_1000.xlsx,04_Daily_Activity,6667,17,completed_task_count,int64,6667,0,0.0,24,2 | 0 | 0
+VELOOP_Simulated_User_Behavior_1000.xlsx,04_Daily_Activity,6667,17,reward_activity_count,int64,6667,0,0.0,43,11 | 2 | 4
+VELOOP_Simulated_User_Behavior_1000.xlsx,04_Daily_Activity,6667,17,xp_activity_count,int64,6667,0,0.0,29,3 | 1 | 2
+VELOOP_Simulated_User_Behavior_1000.xlsx,04_Daily_Activity,6667,17,streak_activity,object,6667,0,0.0,2,Yes | No | Yes
+VELOOP_Simulated_User_Behavior_1000.xlsx,04_Daily_Activity,6667,17,daily_reward_claimed,object,6667,0,0.0,2,Yes | No | Yes
+VELOOP_Simulated_User_Behavior_1000.xlsx,04_Daily_Activity,6667,17,mission_activity,object,6667,0,0.0,2,Yes | No | No
+VELOOP_Simulated_User_Behavior_1000.xlsx,04_Daily_Activity,6667,17,spin_activity,object,6667,0,0.0,2,No | Yes | No
+VELOOP_Simulated_User_Behavior_1000.xlsx,04_Daily_Activity,6667,17,referral_activity,object,6667,0,0.0,2,Yes | No | No
+VELOOP_Simulated_User_Behavior_1000.xlsx,04_Daily_Activity,6667,17,wallet_activity,object,6667,0,0.0,2,Yes | No | Yes
+VELOOP_Simulated_User_Behavior_1000.xlsx,04_Daily_Activity,6667,17,active_flag,object,6667,0,0.0,1,Yes | Yes | Yes
+VELOOP_Simulated_User_Behavior_1000.xlsx,05_Task_Activity,9846,12,activity_id,object,9846,0,0.0,9846,ACT0000001 | ACT0000002 | ACT0000003
+VELOOP_Simulated_User_Behavior_1000.xlsx,05_Task_Activity,9846,12,user_id,object,9846,0,0.0,984,VLUSR000980 | VLUSR000512 | VLUSR000138
+VELOOP_Simulated_User_Behavior_1000.xlsx,05_Task_Activity,9846,12,task_id,object,9846,0,0.0,80,TASK0071 | TASK0080 | TASK0039
+VELOOP_Simulated_User_Behavior_1000.xlsx,05_Task_Activity,9846,12,task_category,object,9846,0,0.0,8,Game | Survey | Advertisement
+VELOOP_Simulated_User_Behavior_1000.xlsx,05_Task_Activity,9846,12,task_viewed_at,datetime64[ns],9846,0,0.0,9091,2026-08-05 19:36:29 | 2026-08-02 01:37:19 | 2026-08-30 19:03:43
+VELOOP_Simulated_User_Behavior_1000.xlsx,05_Task_Activity,9846,12,task_started_at,datetime64[ns],9846,0,0.0,9768,2026-08-05 19:38:50 | 2026-08-02 01:38:10 | 2026-08-30 19:05:08
+VELOOP_Simulated_User_Behavior_1000.xlsx,05_Task_Activity,9846,12,task_completed_at,datetime64[ns],5627,4219,42.85,5616,2026-08-30 19:11:46 | 2026-06-24 19:01:46 | 2026-08-14 16:53:24
+VELOOP_Simulated_User_Behavior_1000.xlsx,05_Task_Activity,9846,12,task_status,object,9846,0,0.0,4,Failed | Abandoned | Completed
+VELOOP_Simulated_User_Behavior_1000.xlsx,05_Task_Activity,9846,12,failure_reason,object,3571,6275,63.73,5,Task unavailable | Validation failed | Timeout
+VELOOP_Simulated_User_Behavior_1000.xlsx,05_Task_Activity,9846,12,reward_status,object,9846,0,0.0,3,Not Credited | Not Credited | Credited
+VELOOP_Simulated_User_Behavior_1000.xlsx,05_Task_Activity,9846,12,device,object,9846,0,0.0,4,Android | iOS | Android
+VELOOP_Simulated_User_Behavior_1000.xlsx,05_Task_Activity,9846,12,session_id,object,9846,0,0.0,4612,SESS0007786 | SESS0004088 | SESS0001070
+VELOOP_Simulated_User_Behavior_1000.xlsx,06_Milestones,4799,6,user_id,object,4799,0,0.0,1000,VLUSR000001 | VLUSR000001 | VLUSR000001
+VELOOP_Simulated_User_Behavior_1000.xlsx,06_Milestones,4799,6,milestone_type,object,4799,0,0.0,12,first_task_completion | first_referral_activity | first_reward_activity
+VELOOP_Simulated_User_Behavior_1000.xlsx,06_Milestones,4799,6,milestone_datetime,datetime64[ns],4799,0,0.0,4452,2026-08-11 10:30:25 | 2026-08-11 10:30:07 | 2026-08-11 10:30:43
+VELOOP_Simulated_User_Behavior_1000.xlsx,06_Milestones,4799,6,milestone_value,int64,4799,0,0.0,100,86 | 96 | 72
+VELOOP_Simulated_User_Behavior_1000.xlsx,06_Milestones,4799,6,source_event,object,4799,0,0.0,36,ad_started | ad_completed | leaderboard_viewed
+VELOOP_Simulated_User_Behavior_1000.xlsx,06_Milestones,4799,6,session_id,object,4759,40,0.83,3248,SESS0000001 | SESS0000001 | SESS0000001
+VELOOP_Simulated_User_Behavior_1000.xlsx,07_Feature_Usage,15,7,feature_name,object,15,0,0.0,15,Badges | CAPTCHA | Daily Reward
+VELOOP_Simulated_User_Behavior_1000.xlsx,07_Feature_Usage,15,7,unique_users,int64,15,0,0.0,15,674 | 824 | 835
+VELOOP_Simulated_User_Behavior_1000.xlsx,07_Feature_Usage,15,7,total_events,int64,15,0,0.0,15,1832 | 2733 | 2499
+VELOOP_Simulated_User_Behavior_1000.xlsx,07_Feature_Usage,15,7,sessions_with_feature,int64,15,0,0.0,15,1538 | 2120 | 1963
+VELOOP_Simulated_User_Behavior_1000.xlsx,07_Feature_Usage,15,7,users_with_success_event,int64,15,0,0.0,12,506 | 527 | 648
+VELOOP_Simulated_User_Behavior_1000.xlsx,07_Feature_Usage,15,7,events_per_user,float64,15,0,0.0,13,2.72 | 3.32 | 2.99
+VELOOP_Simulated_User_Behavior_1000.xlsx,07_Feature_Usage,15,7,sessions_per_user,float64,15,0,0.0,15,2.28 | 2.57 | 2.35
+VELOOP_Simulated_User_Behavior_1000.xlsx,08_Data_Dictionary,26,7,dataset,object,26,0,0.0,6,Users | Users | Users
+VELOOP_Simulated_User_Behavior_1000.xlsx,08_Data_Dictionary,26,7,field_name,object,26,0,0.0,26,user_id | registration_datetime | acquisition_source
+VELOOP_Simulated_User_Behavior_1000.xlsx,08_Data_Dictionary,26,7,data_type,object,26,0,0.0,5,String | Datetime | Category
+VELOOP_Simulated_User_Behavior_1000.xlsx,08_Data_Dictionary,26,7,definition,object,26,0,0.0,26,Unique simulated user identifier | Simulated account registration time | Simulated acquisition source
+VELOOP_Simulated_User_Behavior_1000.xlsx,08_Data_Dictionary,26,7,requirement,object,26,0,0.0,2,Required | Required | Required
+VELOOP_Simulated_User_Behavior_1000.xlsx,08_Data_Dictionary,26,7,validation,object,26,0,0.0,8,Unique/non-null | Valid datetime | Controlled list
+VELOOP_Simulated_User_Behavior_1000.xlsx,08_Data_Dictionary,26,7,analytical_use,object,26,0,0.0,18,User joins | Lifecycle | Acquisition analysis
+VELOOP_Simulated_User_Behavior_1000.xlsx,09_README_Status,15,2,Item,object,15,0,0.0,15,Dataset name | Purpose | Status
+VELOOP_Simulated_User_Behavior_1000.xlsx,09_README_Status,15,2,Value,object,15,0,0.0,15,VELOOP Task 02 — User Behavior & Engagement Intelligence | Standalone behavioral dataset for a 22–25 day Data Analyst project. | SIMULATED / FICTIONAL / FOR ANALYTICAL WORK ONLY
+VELOOP_Simulated_User_Behavior_1000.xlsx,10_Event_Data_Quality_Audit,35714,13,event_id,object,35714,0,0.0,35704,EVT00000001 | EVT00000002 | EVT00000003
+VELOOP_Simulated_User_Behavior_1000.xlsx,10_Event_Data_Quality_Audit,35714,13,user_id,object,35714,0,0.0,984,VLUSR000001 | VLUSR000001 | VLUSR000001
+VELOOP_Simulated_User_Behavior_1000.xlsx,10_Event_Data_Quality_Audit,35714,13,session_id,object,35714,0,0.0,7611,SESS0000001 | SESS0000001 | SESS0000001
+VELOOP_Simulated_User_Behavior_1000.xlsx,10_Event_Data_Quality_Audit,35714,13,event_datetime,datetime64[ns],35714,0,0.0,32194,2026-08-11 10:30:03 | 2026-08-11 10:30:43 | 2026-08-11 10:30:38
+VELOOP_Simulated_User_Behavior_1000.xlsx,10_Event_Data_Quality_Audit,35714,13,feature_name,object,35714,0,0.0,20,missions | leaderboard | wallet
+VELOOP_Simulated_User_Behavior_1000.xlsx,10_Event_Data_Quality_Audit,35714,13,event_name,object,35714,0,0.0,35,mission_viewed | leaderboard_viewed | wallet_viewed
+VELOOP_Simulated_User_Behavior_1000.xlsx,10_Event_Data_Quality_Audit,35714,13,event_status,object,35714,0,0.0,5,Started | Started | Started
+VELOOP_Simulated_User_Behavior_1000.xlsx,10_Event_Data_Quality_Audit,35714,13,device,object,35714,0,0.0,4,Android | Android | Android
+VELOOP_Simulated_User_Behavior_1000.xlsx,10_Event_Data_Quality_Audit,35714,13,platform,object,35714,0,0.0,1,Web | Web | Web
+VELOOP_Simulated_User_Behavior_1000.xlsx,10_Event_Data_Quality_Audit,35714,13,acquisition_source,object,35714,0,0.0,7,WhatsApp | WhatsApp | WhatsApp
+VELOOP_Simulated_User_Behavior_1000.xlsx,10_Event_Data_Quality_Audit,35714,13,sequence_number,int64,35714,0,0.0,33,3 | 3 | 1
+VELOOP_Simulated_User_Behavior_1000.xlsx,10_Event_Data_Quality_Audit,35714,13,reward_related_flag,object,35714,0,0.0,2,Yes | No | No
+VELOOP_Simulated_User_Behavior_1000.xlsx,10_Event_Data_Quality_Audit,35714,13,xp_related_flag,object,35714,0,0.0,2,Yes | No | No
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,user_id,object,1000,0,0.0,1000,VLUSR000001 | VLUSR000002 | VLUSR000003
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,full_name,object,1000,0,0.0,404,Sanjay Singh | Diya Chatterjee | Pooja Singh
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,email,object,1000,0,0.0,1000,sanjay.singh1@gmail.com | diya.chatterjee2@gmail.com | pooja.singh3@outlook.com
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,age,int64,1000,0,0.0,21,35 | 20 | 20
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,gender,object,1000,0,0.0,3,Male | Female | Male
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,state,object,1000,0,0.0,17,Odisha | Odisha | Bihar
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,city,object,1000,0,0.0,29,Bhubaneswar | Bhubaneswar | Gaya
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,registration_datetime,datetime64[ns],1000,0,0.0,999,2026-06-10 07:14:00 | 2026-05-27 14:37:00 | 2026-09-02 08:51:00
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,acquisition_source,object,1000,0,0.0,7,Organic Search | Direct | Organic Search
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,referral_source_detail,object,119,881,88.1,1,Friend/Family | Friend/Family | Friend/Family
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,primary_device,object,1000,0,0.0,4,Android | Windows | Android
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,platform,object,1000,0,0.0,1,Web | Web | Web
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,account_status,object,1000,0,0.0,4,Inactive | Inactive | Active
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,email_verification_status,object,1000,0,0.0,2,Verified | Pending | Verified
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,onboarding_status,object,1000,0,0.0,3,Completed | Completed | Completed
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,last_login_datetime,datetime64[ns],928,72,7.2,899,2026-06-10 10:14:00 | 2026-06-19 16:00:00 | 2026-09-04 01:51:00
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,lifetime_sessions,int64,1000,0,0.0,58,8 | 5 | 2
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,active_days,int64,1000,0,0.0,33,8 | 5 | 2
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,xp_balance,int64,1000,0,0.0,450,76 | 234 | 227
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,referral_code,object,1000,0,0.0,1000,VL850800 | VL201414 | VL793384
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,days_since_registration,float64,1000,0,0.0,754,96.7 | 110.4 | 12.6
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,is_active_7d,object,1000,0,0.0,2,No | No | No
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,is_active_30d,object,1000,0,0.0,2,No | No | Yes
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,consent_status,object,1000,0,0.0,2,Accepted | Accepted | Pending
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,marketing_opt_in,object,1000,0,0.0,2,No | Yes | No
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,account_created_via,object,1000,0,0.0,2,Web Registration | Web Registration | Web Registration
+VELoop_Rewards_Data_01.xlsx,Users_1000_Clean,1000,27,country,object,1000,0,0.0,1,India | India | India
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,user_id,object,1008,0,0.0,1000,VLUSR000001 | VLUSR000002 | VLUSR000003
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,full_name,object,1008,0,0.0,404,Sanjay Singh | Diya Chatterjee | Pooja Singh
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,email,object,1008,0,0.0,1000,sanjay.singh1@gmail.com | diya.chatterjee2@gmail.com | pooja.singh3@outlook.com
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,age,float64,1007,1,0.1,21,35.0 | 20.0 | 20.0
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,gender,object,1007,1,0.1,3,Male | Female | Male
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,state,object,1008,0,0.0,17,Odisha | Odisha | Bihar
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,city,object,1007,1,0.1,29,Bhubaneswar | Gaya | Noida
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,registration_datetime,object,1007,1,0.1,998,2026-06-10 07:14:00 | 2026-05-27 14:37:00 | 2026-09-02 08:51:00
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,acquisition_source,object,1007,1,0.1,7,Organic Search | Organic Search | Organic Search
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,referral_source_detail,object,123,885,87.8,1,Friend/Family | Friend/Family | Friend/Family
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,primary_device,object,1007,1,0.1,4,Android | Windows | Android
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,platform,object,1008,0,0.0,1,Web | Web | Web
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,account_status,object,1008,0,0.0,4,Inactive | Inactive | Active
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,email_verification_status,object,1007,1,0.1,2,Verified | Pending | Verified
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,onboarding_status,object,1007,1,0.1,3,Completed | Completed | Completed
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,last_login_datetime,datetime64[ns],935,73,7.24,898,2026-06-10 10:14:00 | 2026-06-19 16:00:00 | 2026-09-04 01:51:00
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,lifetime_sessions,int64,1008,0,0.0,58,8 | 5 | 2
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,active_days,int64,1008,0,0.0,33,8 | 5 | 2
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,xp_balance,int64,1008,0,0.0,450,76 | 234 | 227
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,referral_code,object,1008,0,0.0,1000,VL850800 | VL201414 | VL793384
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,days_since_registration,float64,1008,0,0.0,754,96.7 | 110.4 | 12.6
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,is_active_7d,object,1008,0,0.0,2,No | No | No
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,is_active_30d,object,1008,0,0.0,2,No | No | Yes
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,consent_status,object,1008,0,0.0,2,Accepted | Accepted | Pending
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,marketing_opt_in,object,1008,0,0.0,2,No | Yes | No
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,account_created_via,object,1008,0,0.0,2,Web Registration | Web Registration | Web Registration
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,country,object,1008,0,0.0,1,India | India | India
+VELoop_Rewards_Data_01.xlsx,Users_Messy_Audit,1008,28,data_environment,object,1008,0,0.0,1,SIMULATED — NOT ACTUAL VELOOP DATA | SIMULATED — NOT ACTUAL VELOOP DATA | SIMULATED — NOT ACTUAL VELOOP DATA
+VELoop_Rewards_Data_01.xlsx,Data_Dictionary,25,5,field_name,object,25,0,0.0,25,user_id | full_name | email
+VELoop_Rewards_Data_01.xlsx,Data_Dictionary,25,5,data_type,object,25,0,0.0,5,String | String | String
+VELoop_Rewards_Data_01.xlsx,Data_Dictionary,25,5,definition,object,25,0,0.0,25,Unique simulated user identifier | Simulated display name | Simulated email address
+VELoop_Rewards_Data_01.xlsx,Data_Dictionary,25,5,requirement,object,25,0,0.0,4,Required | Required | Required
+VELoop_Rewards_Data_01.xlsx,Data_Dictionary,25,5,validation,object,25,0,0.0,19,Unique; non-null | Non-empty | Valid email format
+VELoop_Rewards_Data_01.xlsx,Synthetic_Summary,8,2,Metric,object,8,0,0.0,8,Users | Active 7d | Active 30d
+VELoop_Rewards_Data_01.xlsx,Synthetic_Summary,8,2,Value,int64,8,0,0.0,8,1000 | 78 | 325
+VELoop_Rewards_Data_01.xlsx,README_Data_Status,7,2,Item,object,7,0,0.0,7,Purpose | Status | Rows
+VELoop_Rewards_Data_01.xlsx,README_Data_Status,7,2,Value,object,7,0,0.0,7,"Standalone Users dataset for Task 01 | SIMULATED / FICTIONAL / FOR ANALYTICAL WORK ONLY | 1,000 clean users; 1,008 audit rows"
